@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Project Presentation Portal</title>
+
+    <style>
+
+        * {
+
+            box-sizing: border-box;
+
+            margin: 0;
+
+            padding: 0;
+
+        }
+
+
+
+        body {
+
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+            background-color: #f8fafc; /* Subtle off-white background matching the image */
+
+            color: #1e293b;
+
+            line-height: 1.5;
+
+            padding: 60px 20px;
+
+            display: flex;
+
+            flex-direction: column;
+
+            align-items: center;
+
+        }
+
+
+
+        .header-container {
+
+            text-align: center;
+
+            margin-bottom: 45px;
+
+            max-width: 800px;
+
+        }
+
+
+
+        h1 {
+
+            font-size: 2.4rem;
+
+            color: #203a54; /* Deep slate blue */
+
+            font-weight: 700;
+
+            margin-bottom: 18px;
+
+            letter-spacing: -0.5px;
+
+        }
+
+
+
+        .subtitle {
+
+            font-size: 1.15rem;
+
+            color: #5c677d; /* Soft muted gray */
+
+            font-weight: 400;
+
+        }
+
+
+
+        .cards-container {
+
+            display: grid;
+
+            grid-template-columns: repeat(1, 1fr);
+
+            gap: 28px;
+
+            width: 100%;
+
+            max-width: 1140px;
+
+            padding: 0 10px;
+
+	    justify-content: center;
+        }
+
+
+
+        /* Responsive breakpoints for clean layout scaling */
+
+        @media (min-width: 768px) {
+
+            .cards-container {
+
+                grid-template-columns: repeat(2, 1fr);
+
+            }
+
+        }
+
+
+
+        @media (min-width: 1024px) {
+
+            .cards-container {
+
+                grid-template-columns: repeat(2, 1fr);
+
+            }
+
+        }
+
+
+
+        .card {
+
+            background: #ffffff;
+
+            border-radius: 10px;
+
+            border-top: 5px solid #3b82f6; /* Accent blue top bar */
+
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+
+            padding: 32px 28px;
+
+        }
+
+
+
+        .name {
+
+            font-size: 1.55rem;
+
+            font-weight: 700;
+
+            color: #212529;
+
+            margin-bottom: 20px;
+
+        }
+
+
+
+        .role {
+
+            font-size: 1.05rem;
+
+            font-weight: 600;
+
+            color: #2563eb; /* Bright blue role label */
+
+            margin-bottom: 20px;
+
+        }
+
+
+
+        .info-item {
+
+            font-size: 0.95rem;
+
+            margin-bottom: 12px;
+
+            color: #495057;
+
+        }
+
+
+
+        .info-item:last-child {
+
+            margin-bottom: 0;
+
+        }
+
+
+
+        .info-label {
+
+            font-weight: 700;
+
+            color: #212529;
+
+        }
+
+
+
+        .info-item a {
+
+            color: #2563eb;
+
+            text-decoration: underline;
+
+        }
+
+
+
+        .info-item a:hover {
+
+            color: #1d4ed8;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+
+    <div class="header-container">
+
+        <h1>Project Presentation</h1>
+
+    </div>
+
+
+
+    <div class="cards-container">
+
+        <div class="card">
+
+            <div class="name">Prof. Dr. Andreas Bräuninger</div>
+
+            <div class="role">Molecular pathology</div>
+
+            <div class="info-item"><span class="info-label">Email:</span> <a href="mailto:andreas.braeuninger@patho.med.uni-giessen.de">andreas.braeuninger@patho.med.uni-giessen.de</a></div>
+	    <div class="info-item"><span class="info-label">Affiliation:</span> UKGM Gießen</div>
+            <div class="info-item"><span class="info-label">Website:</span> <a href="https://www.ukgm.de/ugm_2/deu/ugi_pat/ugi_pat_team.php?id=3293" target="_blank" rel="noopener noreferrer">Prof. Dr. Bräuninger</a></div>
+
+        </div>
+
+
+
+
+
+        <div class="card">
+
+            <div class="name">Maximilian Dörrbecker</div>
+
+            <div class="role">Ph.D. candidate</div>
+
+            <div class="info-item"><span class="info-label">Email:</span> <a href="mailto:Maximilian.Doerrbecker@gen.bio.uni-giessen.de">Maximilian.Doerrbecker@gen.bio.uni-giessen.de</a></div>
+	    <div class="info-item"><span class="info-label">Affiliation:</span> Justus-Liebig-University Gießen</div>
+            <div class="info-item"><span class="info-label">LinkedIn:</span> <a href="https://www.linkedin.com/in/maximilian-d%C3%B6rrbecker/" target="_blank" rel="noopener noreferrer">Maximilian Dörrbecker</a></div>
+            <div class="info-item"><span class="info-label">Focus:</span> Biomedical informatics & systems medicine</div>
+
+        </div>
+
+    </div>
+
+
+
+</body>
+
+</html> 
+
